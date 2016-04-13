@@ -11,3 +11,7 @@ Online source code
 
 ---> http://androidxref.com
 ****
+
+https://code.google.com/p/android/
+
+http://tools.android.com/filing-bugs
